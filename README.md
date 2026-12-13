@@ -2,7 +2,7 @@
 
 > A creative, Among Us–themed developer portfolio built with **Next.js 15**, **Tailwind CSS**, and **Framer Motion**. Designed to stand out — featuring animated impostor intro sequences, interactive mini-games, floating space characters, and a fully responsive design.
 
-🌐 **Live Demo:** [amongus-portfolio.vercel.app](https://abduiwahid-portfolio.vercel.app)
+🌐 **Live Demo:** [amongus-portfolio.vercel.app](https://amongus-portfolio.vercel.app)
 
 ---
 
